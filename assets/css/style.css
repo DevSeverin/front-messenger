@@ -33,7 +33,7 @@ body {
 
 .chat-messenger {
     position: fixed;
-    right: 40px;
+    left: 45px;
     bottom: 45px;
     background-color: #fff;
     height: 350px;
@@ -280,29 +280,45 @@ body {
 ---------------------------------- */
 
 .all-user {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
     background-color: #fff;
     min-width: 300px;
     width: 100%;
-    max-width: 400px;
-    overflow-y: auto;
-    /* height: 635px; */
-    scrollbar-width: thin;
-    scrollbar-color: #04226d transparent;
+    max-width: 600px;
     padding: 15px 10px;
 }
 
 .all-user h1 {
     font-size: 1.5em;
     color: #333;
+    margin-left: 10px;
+}
+
+.list-user {
+    position: fixed;
+    overflow-y: auto;
+    min-width: 300px;
+    width: 100%;
+    max-width: 600px;
+    padding: 10px 15px;
+    top: 110px;
+    right: 0;
+    bottom: 0;
+    scrollbar-width: thin;
+    scrollbar-color: #04226d transparent;
 }
 
 .btn-user {
     display: flex;
     cursor: pointer;
     transition: .5s ease;
-    padding: 10px 0;
+    padding: 10px 10px;
     position: relative;
     width: 100%;
+    border-radius: 5px;
 }
 
 .btn-user .vu {
@@ -377,10 +393,6 @@ body {
     align-items: center;
 }
 
-.all-img-online .each-online {
-    margin-left: 10px;
-}
-
 .all-img-online .each-online .contour-img {
     display: flex;
     align-items: center;
@@ -404,8 +416,8 @@ body {
 
 .all-img-online .each-online .btn-user .online {
     position: absolute;
-    bottom: 10px;
-    right: -2px;
+    bottom: 9px;
+    right: 10px;
     width: 12px;
     height: 12px;
     background-color: #196e02;
